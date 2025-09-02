@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebDynpro xmlns="http://www.sap.com/wd/webdynpro">
+  <View name="MarriagePortalView">
+    <Title>Jain's First Free Marriage Portal</Title>
+    <FlowLayout id="mainLayout" orientation="vertical" hAlign="center" vAlign="top" width="100%">
+      <Image id="topDecorativePattern"
+             source="/sap/bc/webdynpro/sap/z_marriage_app/images/top_pattern.png"
+             alt="Decorative Top Border"
+             width="100%" />
+
+      <TextView id="portalMainHeading"
+                text="Jain's First Free Marriage Portal"
+                design="sap.com/pb/default/design/Heading1"
+                textAlign="center"
+                wrapping="true"
+                width="auto" />
+
+      <FlowLayout id="centralIllustrationContainer" orientation="vertical" hAlign="center" vAlign="middle"
+                  width="100%">
+        <Image id="mainIllustration"
+               source="/sap/bc/webdynpro/sap/z_marriage_app/images/main_illustration.png"
+               alt="Man and Woman with Floral Wreath Illustration"
+               width="auto" height="auto" />
+        <TextView id="websiteDomain"
+                  text="JAIN-VIVAH.COM"
+                  design="sap.com/pb/default/design/Label"
+                  textAlign="center"
+                  wrapping="false" />
+      </FlowLayout>
+
+      <Button id="registerNowButton"
+              text="REGISTER&#x0A;NOW"
+              onAction="onActionRegister"
+              design="Emphasized"
+              tooltip="Click to register for the marriage portal"
+              width="250px" height="100px" />
+
+      <FlowLayout id="bottomLeftLogoContainer" orientation="horizontal" hAlign="left" width="100%">
+        <Image id="bottomLeftLogo"
+               source="/sap/bc/webdynpro/sap/z_marriage_app/images/heart_logo.png"
+               alt="Marriage Portal Logo"
+               width="80px" height="80px" />
+      </FlowLayout>
+      
+      <Image id="bottomDecorativePattern"
+             source="/sap/bc/webdynpro/sap/z_marriage_app/images/bottom_pattern.png"
+             alt="Decorative Bottom Border"
+             width="100%" />
+    </FlowLayout>
+  </View>
+  <Controller name="MarriagePortalViewController">
+    <Methods>
+      <Method name="onActionRegister">
+        <Parameters />
+        <Implementation>
+          <!-- Logic to handle the registration action -->
+          <!-- Example: wdComponentAPI.getNavigation().navigate("RegistrationPage"); -->
+        </Implementation>
+      </Method>
+    </Methods>
+  </Controller>
+</WebDynpro>

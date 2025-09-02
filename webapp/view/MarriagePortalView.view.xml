@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mvc:View xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:layout="sap.ui.layout"
+  xmlns:form="sap.ui.layout.form"
+  xmlns:core="sap.ui.core"
+  xmlns:richtexteditor="sap.ui.richtexteditor"
+  xmlns:viz="sap.viz.ui5"
+  controllerName="preview.app.controller.MarriagePortalView"
+  displayBlock="true">
+  <Page title="MarriagePortalView" enableScrolling="true">
+    <content>
+      <Title id="title_3y1li4et" text="Jain's First Free Marriage Portal"/>
+      <form:SimpleForm id="mainLayout" width="100%">
+        <layout:VerticalLayout id="topDecorativePattern" width="100%"/>
+        <layout:VerticalLayout id="bottomDecorativePattern" width="100%"/>
+        <Text id="portalMainHeading" text="Jain's First Free Marriage Portal" width="auto"/>
+        <form:SimpleForm id="centralIllustrationContainer" width="100%">
+          <Text id="mainIllustration" width="auto" height="auto"/>
+          <Text id="websiteDomain" text="JAIN-VIVAH.COM"/>
+        </form:SimpleForm>
+        <form:SimpleForm id="bottomLeftLogoContainer" width="100%">
+          <Text id="bottomLeftLogo" width="80px" height="80px"/>
+        </form:SimpleForm>
+        <Button id="registerNowButton" text="REGISTER
+NOW" press="onOnActionRegister" width="250px" height="100px"/>
+      </form:SimpleForm>
+    </content>
+  </Page>
+</mvc:View>
